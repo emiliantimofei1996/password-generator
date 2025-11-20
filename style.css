@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-text: #43DA80;
+    --background-back: #1C2430;
+    --button-back: #1E2937;
+    --button-single-back: #12B075;
+    --professional-white: #FEFFFF;
+    --professional-grey: #d6d6d6;
+}
+
+body {
+    font-family: "Inconsolata", monospace;
+    height: 100vh;
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--background-back);
+}
+
+main {
+    height: 70%;
+    width: 70%;
+}
+
+h1 {
+    color: var(--professional-white);
+}
+
+main>p {
+    color: var(--professional-grey);
+    padding: 1rem 0 2rem;
+}
+
+span {
+    color: var(--color-text);
+}
+
+button {
+    background-color: var(--button-single-back);
+    color: var(--professional-white);
+    border: var(--button-back) solid 1px;
+    padding: 0.5rem 1.5rem;
+    font-size: 1.5rem;
+    border-radius: 0.5rem;
+    font-family: inherit;
+    font-weight: inherit;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+hr {
+    border: none;
+    border-top: 2px solid var(--button-back);
+    width: 300px;
+    margin: 1.5rem 0;
+}
+
+#wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#wrapper>p,
+button {
+    cursor: pointer;
+}
+
+#wrapper>p {
+    background-color: var(--button-back);
+    color: var(--button-single-back);
+    padding: 0.5rem 1rem;
+    width: 300px;
+    text-align: center;
+    border-radius: 0.5rem;
+}
+
+#wrapper>p:active {
+    transform: scale(0.95);
+}
+
+#first-v,
+#second-v {
+    display: none;
+}
